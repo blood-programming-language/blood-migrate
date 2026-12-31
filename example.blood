@@ -1,0 +1,14 @@
+namespace blood_migrate_example
+
+/// A tiny reference port for restricted integer arithmetic.
+pub fn affine(x: i64) -> i64 {
+    x * 2 + 3
+}
+
+pub fn main() -> u8 {
+    if affine(4) == 11 && affine(-3) == -3 { 0 } else { 1 }
+}
+
+test "example contract" {
+    assert affine(4) == 11 && affine(-3) == -3
+}
