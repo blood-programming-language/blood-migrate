@@ -1,0 +1,12 @@
+# blood-migrate
+
+> Workspace assessment and restricted Python-to-Blood arithmetic migration. Independent community local candidate, not released.
+
+## Reference
+- [README](README.md)
+- [Implementation](migrate.py)
+- [Agent skill](skills/blood-migrate/SKILL.md)
+- [Security](SECURITY.md)
+
+## Scope
+Scans multiple languages. Converts only typed, pure integer arithmetic functions with signed 16-bit inputs; no whole-app conversion.
