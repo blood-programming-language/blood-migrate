@@ -1,10 +1,11 @@
 # blood-migrate
 
-> Workspace assessment and restricted Python-to-Blood arithmetic migration. Independent community local candidate, not released.
+> Workspace assessment and restricted Python-to-Blood arithmetic migration. Independent experimental community project.
 
 ## Reference
 - [README](README.md)
 - [Implementation](migrate.py)
+- [Manifest](package.blood)
 - [Agent skill](skills/blood-migrate/SKILL.md)
 - [Security](SECURITY.md)
 
